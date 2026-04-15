@@ -1,0 +1,8 @@
+lancedb>=0.30.0
+ollama>=0.6.0
+mcp[cli]>=1.0.0
+networkx>=3.2
+pyyaml>=6.0
+watchdog>=4.0
+numpy>=1.26
+pandas>=2.0

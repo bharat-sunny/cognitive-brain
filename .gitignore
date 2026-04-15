@@ -1,0 +1,38 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Data (user-generated, not committed)
+*.lance/
+*.lance
+knowledge_graph.json
+cognitive-brain-db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Test artifacts
+/tmp/
+.pytest_cache/
+htmlcov/
+.coverage
